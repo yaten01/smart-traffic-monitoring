@@ -1,0 +1,12 @@
+# Version ranges are lower bounds chosen for compatibility with Python 3.11+.
+# They have not been tested together on every platform; if installation fails,
+# see the troubleshooting section in SETUP.md.
+
+ultralytics>=8.3,<9      # YOLO detection and the ByteTrack implementation (pulls in PyTorch)
+opencv-python>=4.8       # video reading, writing and drawing
+numpy>=1.26
+pandas>=2.1
+plotly>=5.18
+streamlit>=1.40
+imageio-ffmpeg>=0.5      # bundled ffmpeg binary, used to make the output video browser-playable
+pytest>=8.0
